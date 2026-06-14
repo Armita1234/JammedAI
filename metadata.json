@@ -1,0 +1,6 @@
+{
+  "name": "JammedAI",
+  "description": "An educational tutor that guides you through homework problems with progressive hints, step-by-step interactive tutoring, or custom written and animated sound-enabled lessons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+html {
+  transition: font-size 0.2s ease;
+}
+
+html.ts-standard {
+  font-size: 16px;
+}
+html.ts-large {
+  font-size: 20px;
+}
+html.ts-huge {
+  font-size: 24px;
+}
+
+/* Custom subtle floating for active avatars */
+@keyframes float-gentle {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.08); }
+}
+.animate-float-gentle {
+  animation: float-gentle 2.5s ease-in-out infinite;
+}
+
+/* Audio visualizer wave bars */
+@keyframes wave-giggle {
+  0%, 100% { height: 4px; }
+  50% { height: 20px; }
+}
+.bar-anim-1 { animation: wave-giggle 0.6s ease-in-out infinite alternate; }
+.bar-anim-2 { animation: wave-giggle 0.45s ease-in-out infinite alternate 0.15s; }
+.bar-anim-3 { animation: wave-giggle 0.7s ease-in-out infinite alternate 0.3s; }
+.bar-anim-4 { animation: wave-giggle 0.5s ease-in-out infinite alternate 0.05s; }
+
+
